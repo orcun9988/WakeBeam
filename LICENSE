@@ -1,0 +1,53 @@
+WakeBeam Source-Available License, version 1.0
+
+Copyright (c) 2026 Orçun Özer. All rights reserved.
+
+This repository is published so that the source code can be read. It is NOT
+open-source software, and no rights are granted except those listed below.
+
+1. What you may do
+   You may view and read the contents of this repository, and download a copy
+   for your own personal, non-commercial study and reference.
+
+2. What you may not do without prior written permission from the copyright holder
+   a. Use the code, in whole or in part, in any product, application, library
+      or service, whether commercial or not.
+   b. Modify, adapt, translate or create derivative works from it.
+   c. Copy, redistribute, sublicense, sell or publish it, or any derivative of
+      it, in source or compiled form, including on any app store.
+   d. Use the name "WakeBeam", its icon, screenshots or other artwork.
+   e. Remove or alter this license or any copyright notice.
+
+3. GitHub
+   Viewing and forking this repository through GitHub's own features, as the
+   GitHub Terms of Service require for public repositories, is permitted. A
+   fork receives no rights beyond those in section 1.
+
+4. Contributions
+   Issues are welcome. By submitting a pull request you agree that your
+   contribution may be used by the copyright holder under any terms, without
+   compensation.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Termination
+   Any use outside sections 1 and 3 ends your permissions under this license
+   automatically.
+
+For permission requests, open an issue in this repository.
+
+------------------------------------------------------------------------------
+Türkçe özet (bağlayıcı olan yukarıdaki İngilizce metindir)
+
+Bu depo, kaynak kodun okunabilmesi için yayımlanmıştır; açık kaynak değildir.
+Kodu görüntüleyebilir, kişisel ve ticari olmayan inceleme amacıyla
+indirebilirsiniz. Telif sahibinin önceden verilmiş yazılı izni olmadan kodu
+kullanmak, değiştirmek, türev çalışma üretmek, kopyalamak, yeniden dağıtmak,
+satmak veya herhangi bir uygulama mağazasında yayımlamak; "WakeBeam" adını,
+simgesini ve görsellerini kullanmak yasaktır. Yazılım hiçbir garanti
+verilmeden "olduğu gibi" sunulur.
