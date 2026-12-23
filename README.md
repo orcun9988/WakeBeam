@@ -1,6 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="112" alt="WakeBeam icon"></p>
 <h1 align="center">WakeBeam</h1>
 <p align="center">Wake-on-LAN for iPhone · iPhone için Wake-on-LAN</p>
+<p align="center"><a href="https://apps.apple.com/app/id6842395759"><b>Download on the App Store</b></a></p>
 <p align="center"><a href="#english">English</a> · <a href="#türkçe">Türkçe</a></p>
 
 <p align="center">
@@ -16,7 +17,7 @@
 
 WakeBeam is an iPhone app that turns on computers on your network by sending a Wake-on-LAN magic packet, then checks whether the computer really woke up.
 
-**App Store:** version 1.0 is currently in App Review. The store link will be added here once the app is live. Support page and privacy policy: <https://orcun9988.github.io/wakebeam/>
+**App Store:** WakeBeam is available on the App Store: <https://apps.apple.com/app/id6842395759>. Support page and privacy policy: <https://orcun9988.github.io/wakebeam/>
 
 ### What the app does
 
@@ -65,7 +66,7 @@ Source-available, **all rights reserved**. You may read the code; using, modifyi
 
 WakeBeam, ağınızdaki bilgisayarları Wake-on-LAN sihirli paketi göndererek açan ve bilgisayarın gerçekten açılıp açılmadığını denetleyen bir iPhone uygulamasıdır.
 
-**App Store:** 1.0 sürümü şu anda App Store incelemesinde. Uygulama yayına girdiğinde mağaza bağlantısı buraya eklenecek. Destek sayfası ve gizlilik politikası: <https://orcun9988.github.io/wakebeam/>
+**App Store:** WakeBeam, App Store'da yayında: <https://apps.apple.com/app/id6842395759>. Destek sayfası ve gizlilik politikası: <https://orcun9988.github.io/wakebeam/>
 
 ### Uygulama ne yapar
 
